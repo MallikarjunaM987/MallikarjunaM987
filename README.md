@@ -92,37 +92,28 @@ interests:
 | 🌐 [**RouteStitch**](https://github.com/MallikarjunaM987/REPO_NAME) | India's first AI-powered multi-modal travel platform — stitches trains, flights, buses & cabs into one route | `React` `TypeScript` `Node.js` |
 | 🗄️ [**Geo-Distributed Database**](https://github.com/MallikarjunaM987/REPO_NAME) | Distributed DB with Raft consensus, CRDTs & consistent hashing | `RocksDB` `Raft` `CRDTs` |
 <br>
-
 ### 📊 GitHub statistics
 
 <div align="center">
   <img src="./github-metrics.svg" alt="GitHub Metrics" />
 </div>
 
-### 🔥 Streak stats
-
-<div align="center">
-  <img src="./github-metrics.svg" alt="GitHub Metrics" />
-</div>
-
-<br>
 ### 🐍 Contribution snake
 
 <div align="center">
-
-![snake](https://github.com/MallikarjunaM987/MallikarjunaM987/blob/output/github-contribution-grid-snake-dark.svg)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MallikarjunaM987/MallikarjunaM987/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MallikarjunaM987/MallikarjunaM987/output/github-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/MallikarjunaM987/MallikarjunaM987/output/github-snake.svg" />
+  </picture>
 </div>
-
-<br>
 
 ### 🔥 Streak stats
 
 <div align="center">
-
-![Streak](https://streak-stats.demolab.com/?user=MallikarjunaM987&theme=tokyonight&hide_border=true)
-
+  <img src="https://streak-stats.demolab.com?user=MallikarjunaM987&theme=tokyonight&hide_border=true" alt="Streak stats" />
 </div>
+
 
 <br>
 
