@@ -91,6 +91,8 @@ interests:
 | 🧠 [**AI Second Brain**](https://github.com/MallikarjunaM987/REPO_NAME) | Privacy-first local RAG assistant powered by LLaMA 3 | `LLaMA 3` `LangChain` `RAG` |
 | 🌐 [**RouteStitch**](https://github.com/MallikarjunaM987/REPO_NAME) | India's first AI-powered multi-modal travel platform — stitches trains, flights, buses & cabs into one route | `React` `TypeScript` `Node.js` |
 | 🗄️ [**Geo-Distributed Database**](https://github.com/MallikarjunaM987/REPO_NAME) | Distributed DB with Raft consensus, CRDTs & consistent hashing | `RocksDB` `Raft` `CRDTs` |
+| 🎨 [Aether](https://github.com/MallikarjunaM987/Aether) | A bespoke digital architecture website | `React` `Vite` |
+| 🤖 [Multi-AI-Synergy-Hub](https://github.com/MallikarjunaM987/Multi-AI-Synergy-Hub) | Multi-AI collaboration and synergy platform | `TypeScript` |
 <br>
 ### 📊 GitHub statistics
 
