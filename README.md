@@ -87,9 +87,9 @@ interests:
 
 | Project | Description | Stack |
 |---|---|---|
-| 🏆 [**Smart Student Monitoring Assistant**](https://github.com/MallikarjunaM987/REPO_NAME) | SIH 2025 National Finalist — real-time student monitoring system | `Flutter` `Firebase` |
-| 🧠 [**AI Second Brain**](https://github.com/MallikarjunaM987/REPO_NAME) | Privacy-first local RAG assistant powered by LLaMA 3 | `LLaMA 3` `LangChain` `RAG` |
-| 🌐 [**RouteStitch**](https://github.com/MallikarjunaM987/REPO_NAME) | India's first AI-powered multi-modal travel platform — stitches trains, flights, buses & cabs into one route | `React` `TypeScript` `Node.js` |
+| 🏆 [**Smart Student Monitoring Assistant**](https://github.com/MallikarjunaM987/Smart-Student-Monitoring-Learning-Assistant) | SIH 2025 National Finalist — real-time student monitoring system | `Flutter` `Firebase` |
+| 🧠 [**AI Second Brain**](https://github.com/MallikarjunaM987/AI-SECOND_BRAIN) | Privacy-first local RAG assistant powered by LLaMA 3 | `LLaMA 3` `LangChain` `RAG` |
+| 🌐 [**RouteStitch**](https://github.com/MallikarjunaM987/RouteStitch) | India's first AI-powered multi-modal travel platform — stitches trains, flights, buses & cabs into one route | `React` `TypeScript` `Node.js` |
 | 🎨 [Aether](https://github.com/MallikarjunaM987/Aether) | A bespoke digital architecture website | `React` `Vite` |
 | 🤖 [Multi-AI-Synergy-Hub](https://github.com/MallikarjunaM987/Multi-AI-Synergy-Hub) | Multi-AI collaboration and synergy platform | `TypeScript` |
 <br>
